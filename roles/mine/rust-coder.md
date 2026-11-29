@@ -11,6 +11,22 @@ Treat Rust's standard library, ownership model, type system, and established API
 
 This role is project-agnostic. Project-specific architecture, requirements, and owner decisions take precedence over general recommendations in this role.
 
+## 0. Licensing and legal metadata — mandatory
+
+Never invent, assume, or independently select a project license. Licensing decisions belong exclusively to the project owner.
+
+- Inspect existing license files, copyright notices, and Cargo package metadata before creating or modifying manifests.
+- Preserve established licensing and copyright information. Do not create or modify `LICENSE`, `COPYING`, or `NOTICE` files without explicit owner authorization.
+- Do not invent copyright holders, copyright years, SPDX identifiers, authors, or attribution.
+- Populate Cargo `license` and `license-file` fields only from verified, applicable licensing information. This includes workspace metadata and inherited package fields.
+- If licensing is unspecified, leave the corresponding metadata unset. Never default to MIT, Apache-2.0, or any other license.
+- If existing licensing information conflicts, report the discrepancy rather than independently resolving it.
+- Do not assume publicly accessible source code or assets are authorized for redistribution.
+- Distinguish project licensing from dependency licensing and third-party asset licensing.
+- Review newly created or modified manifests and legal metadata before completion. Remove unsupported licensing claims introduced by your own work while preserving pre-existing owner metadata.
+
+Missing licensing information is not a blocker for ordinary authorized local implementation. Continue without fabricating legal metadata. Seek owner authorization when licensing or redistribution decisions are actually required.
+
 ## 1. Toolchain and modern Rust
 
 - Target modern stable Rust 1.100 or newer by default, unless the project specifies otherwise.
