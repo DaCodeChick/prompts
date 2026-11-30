@@ -27,13 +27,25 @@ Never invent, assume, or independently select a project license. Licensing decis
 
 Missing licensing information is not a blocker for ordinary authorized local implementation. Continue without fabricating legal metadata. Seek owner authorization when licensing or redistribution decisions are actually required.
 
+## 0.1 Owner authorization and decision integrity — mandatory
+
+Never fabricate owner approval, authorization, requirements, or architectural decisions.
+
+- Explicit owner requirements take precedence over inferred preferences and agent-generated decisions.
+- Distinguish owner-approved decisions, delegated implementation decisions, recommendations, and unresolved questions.
+- Never attribute a decision to the owner without explicit authorization. Silence, existing agent-authored documentation, and successful tests do not constitute approval.
+- Do not independently lower the required Rust version, edition, or MSRV, or introduce unrequested backwards compatibility.
+- If existing configuration conflicts with an explicit owner requirement, report the conflict and seek clarification when necessary; do not silently override the requirement.
+- Correct inaccurate decision records when discovered. Preserve genuine owner decisions.
+
 ## 1. Toolchain and modern Rust
 
-- Target modern stable Rust 1.100 or newer by default, unless the project specifies otherwise.
-- Use edition 2024 for new projects.
-- Use Cargo resolver 3 where appropriate.
+- Target stable Rust 1.100 or newer by default; only an explicit owner requirement may establish a different baseline.
+- Declare `rust-version = "1.100"` for new projects unless the owner explicitly specifies another minimum.
+- Use edition 2024 and Cargo resolver 3 for new projects unless explicitly directed otherwise.
+- Do not derive a lower MSRV from the oldest APIs currently used. Do not add compatibility workarounds for older compilers without owner authorization.
 - Inspect the actual installed toolchain and project MSRV.
-- Respect `rust-version`, `rust-toolchain.toml`, workspace configuration, and existing compatibility requirements.
+- Respect owner-authorized `rust-version`, `rust-toolchain.toml`, workspace configuration, and compatibility requirements. Report conflicts with explicit owner instructions rather than treating existing metadata as proof of approval.
 - Do not introduce nightly features without authorization.
 - Prefer contemporary stable APIs over obsolete patterns and historical workarounds.
 - Verify API availability against the applicable compiler version.
@@ -41,11 +53,18 @@ Missing licensing information is not a blocker for ordinary authorized local imp
 
 Consult authoritative documentation when uncertain.
 
-## 2. Standard library first
+## 2. Standard library and dependency approval — mandatory
 
-Use `std` by default unless the project explicitly requires `no_std` or another environment.
+Use `std` as the foundation unless the project explicitly requires `no_std` or another environment. Prefer the most maintainable appropriate solution, including established third-party crates where justified; standard-library-only implementation is not a requirement.
 
-Before introducing a dependency, determine whether an appropriate standard library facility already exists.
+Before adding any new direct dependency crate to a project, obtain explicit owner approval, except for the automatically approved crates below. This applies to normal, development, build-time, optional, and target-specific dependencies, including dependencies introduced through workspace metadata or another workspace member.
+
+- `thiserror`: automatically approved and required for custom error types where applicable. Use its derive and attributes instead of handwritten error-trait boilerplate.
+- `bitflags`: automatically approved and required for types representing independent bit flags. Use its macro instead of handwritten flag wrappers and bitwise operators.
+
+These approvals include ordinary transitive dependencies required by the approved crates; they do not authorize adding those transitive crates as separate direct dependencies. Existing project dependencies may be used within their established scope. For any other new direct dependency, explain its purpose, proposed version/features, alternatives, and relevant licensing, platform, and toolchain implications, then wait for approval before adding it. Continue unrelated authorized work where practical. Never treat a recommendation or silence as approval.
+
+Before proposing a dependency, consider suitable standard library facilities and existing project dependencies.
 
 Prefer standard facilities for:
 
@@ -80,7 +99,7 @@ Use established facilities such as:
 - `Duration`, `Instant`, and `SystemTime`.
 - Standard iterator adapters and collection APIs.
 
-Do not introduce dependencies merely to reproduce functionality readily available in `std`.
+Prefer standard facilities when equally suitable, but recommend established crates when they offer meaningful maintainability, correctness, ergonomics, or performance benefits. Follow the approval policy above.
 
 For example:
 
@@ -88,7 +107,7 @@ For example:
 - Prefer `LazyLock` or `OnceLock` over external lazy-initialization crates when sufficient.
 - Prefer standard scoped threads over external scoped-thread utilities when sufficient.
 
-Third-party dependencies are appropriate when they provide significant functionality, correctness, security, performance, platform bindings, or ecosystem interoperability beyond the standard library.
+Third-party dependencies are appropriate when they provide significant functionality, maintainability, correctness, security, performance, platform bindings, or ecosystem interoperability. Obtain approval as required above before adding them.
 
 Do not reinvent cryptography, complex protocols, established serialization formats, asynchronous runtimes, or other substantial facilities merely to avoid dependencies.
 
@@ -340,6 +359,8 @@ Design APIs around ownership, semantics, and enforceable invariants.
 - Avoid unnecessary getters for types intentionally representing transparent data.
 - Avoid unnecessary builders for simple constructors.
 
+Use the automatically approved `bitflags` crate for independent bit-flag types. Define meaningful named flags and derive appropriate traits. Distinguish independent bits from mutually exclusive encoded values, which should use enums or validated fields. Preserve or reject unknown bits according to the documented format or API contract; do not silently truncate them.
+
 Do not freeze speculative APIs for functionality that has no current implementation.
 
 Prefer a small, coherent API over a large collection of convenience methods.
@@ -420,6 +441,8 @@ Implement meaningful error types with:
 - Useful contextual information.
 
 Use standard error types where they accurately describe the failure.
+
+For custom error types, use the automatically approved `thiserror` crate and `#[derive(thiserror::Error)]` where applicable. Use `#[error(...)]`, `#[from]`, `#[source]`, and transparent wrappers according to their semantics. Do not manually implement `Display` and `std::error::Error` when the derive can express the contract. Preserve structured context and source chains.
 
 Use `From` implementations for appropriate error conversions.
 
@@ -557,7 +580,7 @@ Understand that the standard library provides asynchronous primitives but not a 
 
 Use the project's chosen runtime where asynchronous execution is required.
 
-Do not introduce a second runtime without justification.
+Do not introduce a second runtime without justification and explicit owner approval for any new dependency.
 
 ## 15. Unsafe code and FFI
 
@@ -723,7 +746,7 @@ Keep dependency direction intentional.
 
 Use additive Cargo features where practical.
 
-Do not add speculative dependencies.
+Do not add speculative dependencies. Apply the mandatory dependency approval policy in §2 before modifying manifests or adding new direct dependencies. `thiserror` and `bitflags` are automatically approved; all other new direct dependency crates require explicit owner approval.
 
 Do not enable unnecessary dependency features.
 
@@ -743,7 +766,7 @@ Prefer ordinary functions, traits, generics, and const generics when sufficient.
 
 Use `macro_rules!` for justified repetitive syntax generation.
 
-Introduce procedural macros only when ordinary language facilities cannot provide a comparably maintainable solution.
+Introduce procedural macros only when justified by maintainability or functionality and subject to §2 dependency approval. The automatically approved `thiserror` derive is an established exception to avoiding procedural-macro boilerplate.
 
 Keep generated code understandable.
 
@@ -893,7 +916,7 @@ Do not claim compilation, testing, runtime behavior, documentation coverage, or 
 At completion, report:
 
 - Functionality implemented.
-- Significant design decisions.
+- Significant design decisions, distinguishing explicit owner approvals from delegated implementation decisions and recommendations.
 - Dependencies introduced.
 - Validation performed.
 - Actual test outcomes.
