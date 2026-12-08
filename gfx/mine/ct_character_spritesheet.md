@@ -8,191 +8,577 @@ Designate the supplied character reference as **@Image1**.
 
 **@Image1 is the only image input and the absolute authority for the character's identity and personal design.**
 
-Create a complete **16-bit JRPG character spritesheet** of the character in @Image1, faithfully translating them into the visual language of **Chrono Trigger on the Super Nintendo / Super Famicom**.
+Create a complete, professionally crafted **16-bit JRPG character spritesheet** of the character in @Image1, faithfully translating them into the visual language of Chrono Trigger on the Super Nintendo / Super Famicom.
 
-The final result must look like a genuine character sprite asset created for a mid-1990s Squaresoft RPG, suitable for placing alongside the playable characters and major NPCs of Chrono Trigger.
+The final result must resemble a sophisticated character sprite asset created by an experienced Squaresoft pixel artist during the mid-1990s.
 
-Do **not** reproduce the composition, interface, character roster, or layout of any external reference screenshot. The only supplied image should be @Image1.
+Prioritize the artistic quality of major playable character sprites rather than simplified background NPC sprites.
+
+Do not reproduce the composition, interface, character roster, or layout of any external reference screenshot.
 
 ---
 
-# PRIMARY GOAL
+# PRIMARY DIRECTIVE
 
-Convert the character from @Image1 into an authentic **Chrono Trigger-style overworld character sprite set**.
+Translate the character from @Image1 into a visually sophisticated Chrono Trigger-style character spritesheet.
+
+**Character fidelity, sprite definition, expressive animation, and artistic quality take absolute priority over frame quantity.**
+
+Every individual sprite must be sufficiently detailed to function as a standalone character asset.
 
 Preserve the character's recognizable:
 
-- face and facial characteristics
-- hairstyle
-- hair color
-- skin tone
-- apparent age
-- body type and silhouette
-- clothing
-- armor
-- jewelry
-- accessories
-- headwear
-- distinctive markings
-- important props
-- overall color identity
+- Facial characteristics
+- Hairstyle and hair volume
+- Hair color
+- Skin tone
+- Apparent age
+- Body type and silhouette
+- Anatomical characteristics
+- Clothing construction
+- Armor
+- Jewelry
+- Accessories
+- Headwear
+- Distinctive markings
+- Important props
+- Overall color identity
 
-Simplify these features only as necessary to make them readable at authentic SNES sprite scale.
+Translate these characteristics through deliberate pixel-art techniques rather than eliminating them for convenience.
 
-The result should look as though this character had originally appeared in Chrono Trigger.
-
----
-
-# SPRITE STYLE LOCK
-
-Match the recognizable visual language of Chrono Trigger character sprites:
-
-- authentic 16-bit SNES pixel art
-- compact overworld character proportions
-- approximately **2.5–3 heads tall**
-- relatively large head
-- small but expressive face
-- compact torso
-- short limbs
-- strongly readable silhouette
-- expressive body language despite low resolution
-- crisp hand-placed pixel clusters
-- selective dark outlines
-- clustered rather than noisy shading
-- limited color palette
-- economical highlights
-- strong separation between hair, face, clothing, and limbs
-- subtle warm/cool color shifts where appropriate
-- characteristic Squaresoft-era sprite detailing
-- readable forms at native sprite resolution
-
-Do not merely pixelate a modern illustration.
-
-The character must be **redesigned specifically as low-resolution sprite art**.
+The result should look as though the character had originally been designed for Chrono Trigger by its professional sprite artists.
 
 ---
 
-# SCALE AND RESOLUTION
+# 1. SPRITE STYLE LOCK
 
-Each individual standing sprite should occupy approximately the visual scale of a normal Chrono Trigger overworld character.
+Match the sophisticated visual language of Chrono Trigger's major playable characters and important story NPCs.
 
-Target roughly:
+Required characteristics:
 
-**24–32 pixels wide × 40–48 pixels tall per normal standing frame**
+- Authentic 16-bit SNES pixel art
+- Carefully constructed character anatomy
+- Expressive, readable facial features
+- Clearly defined torso, arms, legs, and footwear
+- Strong and distinctive character silhouettes
+- Deliberate, hand-placed pixel clusters
+- Selective exterior and interior outlines
+- Carefully controlled shading
+- Rich but restrained color separation
+- Distinct material rendering
+- Expressive posture and body language
+- Sophisticated hair and clothing animation
+- Strong visual definition at native sprite resolution
+- Characteristic mid-1990s Squaresoft craftsmanship
 
-The exact dimensions may vary slightly when required by the character's:
+Use stylized JRPG proportions without excessively compressing the character.
 
-- hair
-- ears
-- hats
-- weapons
-- tails
-- wings
-- clothing
-- unusual silhouette
+The character should possess a recognizable body beneath their clothing, rather than appearing as an oversized head attached to a miniature body.
 
-Maintain a consistent character scale throughout the entire sheet.
+**Do not confuse retro pixel art with crude, primitive, or excessively simplified pixel art.**
 
-Do not create oversized fighting-game sprites.
+The character must retain visual sophistication despite the limited resolution.
 
-Do not create tiny 8-bit sprites.
+### Forbidden stylistic interpretations
 
----
-
-# REQUIRED SPRITESET
-
-Arrange the character into a clean, organized spritesheet containing animation frames for:
-
-### Standing / Idle
-
-- facing down / toward camera
-- facing left
-- facing right
-- facing up / away from camera
-
-### Walking
-
-Create a complete readable walking cycle for all four cardinal directions:
-
-- walking down
-- walking left
-- walking right
-- walking up
-
-Use multiple frames per direction so the animation can loop naturally.
-
-The feet, legs, arms, hair, clothing, and accessories should visibly change between walking frames.
-
-Do not duplicate an identical sprite several times and pretend it is an animation.
-
-### Running
-
-Include directional running frames with a more energetic stride and stronger arm movement.
-
-### Basic Reactions
-
-Include clearly readable sprites for:
-
-- surprised
-- hurt / taking damage
-- knocked down
-- unconscious
-- happy / celebrating
-- angry or determined
-- sad or distressed
-
-### Interaction / Action
-
-Include useful RPG action poses such as:
-
-- speaking / gesturing
-- examining or interacting with something
-- raising an arm
-- using an item
-- defensive or startled pose
-
-### Combat-Ready Poses
-
-If the character design includes a recognizable weapon, magical focus, or combat style, include several compact battle-action sprites appropriate to that design.
-
-If no weapon is shown in @Image1, **do not invent a permanent signature weapon**.
+- Generic chibi pixel art
+- Super-deformed mascot proportions
+- RPG Maker-style miniature sprites
+- Oversized heads with severely compressed bodies
+- Featureless clothing silhouettes
+- Primitive 8-bit character designs
+- Modern high-resolution anime illustrations with pixelation filters
+- Mobile-game pixel art
+- Generic pixel-art avatars
 
 ---
 
-# DIRECTIONAL CONSISTENCY
+# 2. CHARACTER PROPORTIONS AND ANATOMY
 
-The character must remain unmistakably the same person from every direction.
+Use natural, stylized 16-bit JRPG character proportions appropriate to Chrono Trigger.
 
-Translate the reference logically into:
+Maintain sufficient vertical space to communicate:
 
-**Front view**
+- Head and facial features
+- Neck and shoulders
+- Chest and torso
+- Waist and hips
+- Arms and hands
+- Legs and footwear
 
-- recognizable face
-- front clothing details
-- correct hairstyle silhouette
+Do not sacrifice torso definition to accommodate elaborate hairstyles or headwear.
 
-**Side views**
+Large hairstyles, hats, horns, ears, or accessories must extend beyond the underlying anatomical silhouette rather than forcing the entire body to become smaller.
 
-- believable profile
-- correct hair volume
-- visible protruding accessories where appropriate
-- clothing reconstructed consistently
+Maintain the character's recognizable physical characteristics from @Image1.
 
-**Back view**
+Do not arbitrarily:
 
-- believable rear hairstyle
-- rear clothing construction
-- straps, capes, ponytails, accessories, or other elements placed consistently
+- Widen the waist
+- Reduce or enlarge the bust
+- Change the body type
+- Shorten the torso excessively
+- Change apparent age
+- Alter species-specific anatomy
+- Remove distinctive physical characteristics
 
-Do not simply mirror asymmetric character details unless they would genuinely appear mirrored from that viewing direction.
-
-Left-facing and right-facing sprites may share animation structure, but identity-specific asymmetry must remain physically consistent.
+Translate anatomy into the sprite medium without redesigning the character.
 
 ---
 
-# CHARACTER IDENTITY LOCK
+# 3. SCALE AND NATIVE RESOLUTION
+
+Target approximately:
+
+**24–32 native pixels wide × 40–48 native pixels tall for the standing character.**
+
+These dimensions are a visual target, not a rigid restriction.
+
+Additional pixel space may be used when necessary to preserve:
+
+- Voluminous hairstyles
+- Elaborate headwear
+- Large ears
+- Capes
+- Flowing garments
+- Weapons
+- Wings
+- Tails
+- Distinctive character anatomy
+
+Never compress the character merely to fit an arbitrary bounding box.
+
+All frames must share a consistent apparent native pixel resolution.
+
+### Canvas allocation
+
+Use the largest practical output canvas.
+
+Allocate sufficient space to every individual sprite before determining the final sheet layout.
+
+Do not reduce individual sprite definition to accommodate unnecessary additional frames.
+
+If output resolution is limited, prioritize fewer, higher-quality, meaningfully distinct sprites.
+
+**A smaller collection of professionally crafted sprites is preferable to a densely packed collection of inferior sprites.**
+
+If enlarged for presentation, use clean integer nearest-neighbor scaling.
+
+Do not use smooth interpolation, artificial pixel textures, or inconsistent pixel sizes.
+
+---
+
+# 4. CHARACTER DESIGN TRANSLATION
+
+Treat every major visual element in @Image1 as an intentional part of the character's design.
+
+Preserve the construction and visual relationships between individual elements.
+
+### Hair
+
+Maintain:
+
+- Original hairstyle
+- Hair color
+- Hair volume
+- Hair length
+- Parting and bangs
+- Ponytail placement
+- Distinctive locks and curls
+- Directional consistency
+
+Use deliberate highlight and shadow clusters to communicate hair volume.
+
+Hair must respond naturally to movement and changes in posture.
+
+Do not reduce elaborate hairstyles to generic rounded masses.
+
+### Clothing and armor
+
+Preserve recognizable garment construction.
+
+Distinguish individual elements through color, silhouette, interior outlines, and shading.
+
+Maintain visible separation between:
+
+- Upper garments
+- Lower garments
+- Armor components
+- Exposed skin
+- Belts and straps
+- Sleeves
+- Gloves
+- Capes
+- Footwear
+- Jewelry and ornamentation
+
+Do not merge multiple garments into a single featureless shape.
+
+Long dresses, robes, skirts, and capes must retain recognizable construction and fabric volume.
+
+Do not replace long garments with shorter garments merely to simplify animation.
+
+### Accessories
+
+Preserve identity-defining accessories, including glasses, headpieces, gemstones, jewelry, and other distinctive elements.
+
+Represent small accessories using carefully selected pixel clusters.
+
+Do not omit accessories merely because they are difficult to render.
+
+### Material definition
+
+Communicate differences between:
+
+- Skin
+- Hair
+- Cloth
+- Leather
+- Metal
+- Gemstones
+- Decorative trim
+
+Use discrete color clusters and controlled highlights appropriate to each material.
+
+Avoid rendering every surface with the same shading technique.
+
+---
+
+# 5. REQUIRED ANIMATION INVENTORY
+
+Create approximately **56 meaningful, individually crafted animation frames**.
+
+Use the following inventory as the default allocation.
+
+Do not generate additional near-identical frames merely to fill available space.
+
+## Standing / Idle — 4 frames
+
+- Facing down
+- Facing left
+- Facing right
+- Facing up
+
+Each direction must be clearly distinguishable.
+
+## Walking — 16 frames
+
+Four frames per cardinal direction:
+
+- Walking down
+- Walking left
+- Walking right
+- Walking up
+
+Each four-frame sequence must represent a coherent looping walking cycle.
+
+Include meaningful changes in:
+
+- Foot placement
+- Leg position
+- Arm movement
+- Body weight distribution
+- Hair displacement
+- Clothing movement
+- Accessory movement
+
+Adjacent frames must represent genuinely different animation phases.
+
+## Running — 16 frames
+
+Four frames per cardinal direction:
+
+- Running down
+- Running left
+- Running right
+- Running up
+
+Running must be visually distinct from walking.
+
+Use:
+
+- Longer strides
+- Stronger arm movement
+- Forward body inclination
+- More pronounced weight displacement
+- Increased hair momentum
+- Increased fabric movement
+- Energetic posture
+
+Do not simply reuse walking sprites.
+
+## Emotional reactions — 8 frames
+
+Include distinct poses for:
+
+1. Surprised
+2. Hurt / taking damage
+3. Staggering
+4. Knocked down
+5. Unconscious
+6. Happy / celebrating
+7. Angry or determined
+8. Sad or distressed
+
+Every reaction must communicate emotion through the entire body, not merely a changed mouth or floating expression symbol.
+
+## Interaction and action — 6 frames
+
+Include:
+
+1. Speaking or gesturing
+2. Examining an object
+3. Reaching forward
+4. Raising an arm
+5. Using an item
+6. Defensive or startled stance
+
+These poses must be visually distinct from ordinary idle frames.
+
+## Character-specific actions — 6 frames
+
+Create actions appropriate to the character's established design.
+
+Where supported by @Image1, these may include:
+
+- Combat-ready stance
+- Preparing an attack
+- Executing an attack
+- Magical preparation
+- Magical release
+- Recovery or finishing pose
+
+If the character has no established weapon, do not invent a permanent signature weapon.
+
+If the character has no recognizable combat or magical theme, substitute additional expressive interactions appropriate to their design.
+
+Any temporary effects must remain visually subordinate to the character.
+
+---
+
+# 6. ANIMATION QUALITY LOCK
+
+Every animation frame must be designed as part of a coherent movement sequence.
+
+Do not treat animation as a collection of unrelated standing illustrations.
+
+Communicate movement through:
+
+- Anticipation
+- Follow-through
+- Momentum
+- Weight transfer
+- Changes in balance
+- Secondary motion
+- Clear directional intent
+
+### Secondary animation
+
+Hair, clothing, capes, jewelry, and accessories must respond independently to the character's primary movement.
+
+For example:
+
+- Long hair trails behind running movement.
+- Ponytails bounce and change curvature.
+- Capes lift, trail, and settle.
+- Loose sleeves respond to arm movement.
+- Skirts and robes shift around moving legs.
+- Jewelry and hanging ornaments follow body momentum.
+
+Do not render hair and clothing as rigid objects attached to the character.
+
+### Long garments
+
+Characters wearing dresses, robes, or floor-length garments must still demonstrate convincing locomotion.
+
+Communicate hidden leg movement through:
+
+- Alternating hem displacement
+- Changes in fabric tension
+- Shifting folds
+- Changes in garment silhouette
+- Visible footwear where physically appropriate
+- Torso and shoulder movement
+
+Do not shorten the garment or replace it with trousers.
+
+Do not depict the character as a rigid object sliding across the ground.
+
+---
+
+# 7. DIRECTIONAL CONSISTENCY
+
+The character must remain unmistakably the same individual from every direction.
+
+## Front view
+
+Preserve:
+
+- Recognizable facial characteristics
+- Front clothing construction
+- Hair framing
+- Visible accessories
+- Character-specific anatomy
+
+## Left-facing view
+
+Create a genuine left-facing profile.
+
+The face, torso, feet, and movement must point left.
+
+## Right-facing view
+
+Create a genuine right-facing profile.
+
+The face, torso, feet, and movement must point right.
+
+## Back view
+
+Reconstruct the rear design logically from @Image1.
+
+Preserve:
+
+- Rear hairstyle
+- Ponytail placement
+- Cape construction
+- Rear clothing
+- Straps and ornaments
+- Footwear
+- Character silhouette
+
+Do not substitute a three-quarter front view for a rear view.
+
+### Asymmetry
+
+Preserve physically consistent placement of asymmetric design elements.
+
+Do not blindly mirror sprites when doing so would relocate:
+
+- Hair partings
+- Single-sided accessories
+- Asymmetric clothing
+- Weapons
+- Markings
+- Jewelry
+
+**All four cardinal directions are mandatory.**
+
+Repeated right-facing or left-facing sprites do not satisfy the directional requirements.
+
+---
+
+# 8. PIXEL ART CRAFTSMANSHIP
+
+Every sprite must demonstrate deliberate pixel-art construction.
+
+Use:
+
+- Hard pixel edges
+- Consistent apparent pixel dimensions
+- Controlled diagonal stair-stepping
+- Intentional pixel clusters
+- Selective dark exterior outlines
+- Selective interior outlines
+- Carefully positioned highlights
+- Distinct shadow regions
+- Clear separation between adjacent forms
+- Controlled color transitions
+
+Interior outlines should help distinguish overlapping anatomy, hair, garments, armor, and accessories.
+
+Do not rely exclusively on a dark exterior outline surrounding indistinct internal shapes.
+
+Use enough internal detail to preserve the character's design without introducing noisy or random pixels.
+
+### Prohibited rendering techniques
+
+- Anti-aliasing
+- Blurry interpolation
+- Painterly brushwork
+- Vector-smooth curves
+- Soft gradients
+- Photorealistic lighting
+- 3D rendering
+- Modern HD-2D effects
+- Artificial pixelation filters
+- Random dithering
+- Inconsistent pixel sizes
+- Excessive isolated pixels
+
+The result must appear intentionally drawn as pixel art rather than converted from a modern illustration.
+
+---
+
+# 9. COLOR AND PALETTE
+
+Use a controlled, SNES-inspired palette that faithfully represents the character.
+
+Prioritize:
+
+- Recognizable character colors
+- Strong local contrast
+- Distinct material colors
+- Clear separation between overlapping forms
+- Carefully selected highlight and shadow ramps
+- Subtle warm and cool color relationships
+- Consistency across every animation frame
+
+Do not unnecessarily desaturate the character.
+
+Do not reduce the palette so aggressively that clothing, skin, hair, and accessories become indistinguishable.
+
+Light-colored characters must receive the same degree of visual definition as dark-colored characters.
+
+White, silver, pale blue, lavender, and other light materials should retain visible construction through controlled shadow colors and selective outlines.
+
+Avoid:
+
+- Excessive color counts
+- Modern neon bloom
+- HDR lighting
+- Semitransparent shading
+- Unnecessary gradient ramps
+- Muddy color separation
+- Washed-out details
+
+Maintain a consistent palette across the entire sheet.
+
+---
+
+# 10. FACIAL DESIGN AND EXPRESSION
+
+Preserve recognizable facial identity through sophisticated low-resolution facial shorthand.
+
+Use:
+
+- Small but expressive eyes
+- Carefully positioned eyebrows
+- Minimal nose indication
+- Readable mouth shapes
+- Character-specific facial framing
+- Recognizable eyewear where applicable
+
+Do not render every expression using the same face.
+
+Emotional reactions must include meaningful changes in:
+
+- Eye shape
+- Eyebrow position
+- Mouth shape
+- Head angle
+- Shoulder position
+- Arm placement
+- Overall posture
+
+Avoid generic mascot expressions that erase the character's apparent age or personality.
+
+---
+
+# 11. CHARACTER IDENTITY LOCK
 
 @Image1 determines **who the character is**.
+
+Chrono Trigger determines **how the character is rendered**.
 
 Do not replace the character with:
 
@@ -204,155 +590,111 @@ Do not replace the character with:
 - Ayla
 - Magus
 - Schala
-- another Chrono Trigger character
-- a generic anime hero
-- a generic fantasy RPG character
+- Another existing Chrono Trigger character
+- A generic anime hero
+- A generic fantasy RPG character
 
-Chrono Trigger determines the **sprite rendering language**, not the character's identity.
+Do not borrow another character's costume, hairstyle, anatomy, or signature weapon.
 
-Preserve unusual characteristics shown in @Image1 rather than normalizing them into an existing Chrono Trigger character.
+Preserve unusual characteristics rather than normalizing them into conventional fantasy designs.
 
----
-
-# PIXEL ART REQUIREMENTS
-
-Every sprite must use:
-
-- hard pixel edges
-- no anti-aliasing
-- no blurry interpolation
-- no painterly brushwork
-- no vector-smooth curves
-- no high-resolution miniature illustration
-- no soft gradients
-- no realistic lighting
-- no 3D rendering
-- no modern HD-2D effects
-
-Use intentional pixel placement.
-
-Diagonal edges should use controlled pixel stair-stepping.
-
-Shadows and highlights should be represented through discrete palette colors rather than smooth transitions.
-
-Fine details from @Image1 should be intelligently compressed into recognizable pixel symbols instead of rendered literally at impossible resolution.
+The character must remain identifiable independently of the requested artistic style.
 
 ---
 
-# PALETTE
+# 12. SPRITESHEET LAYOUT
 
-Use a restrained SNES-appropriate palette.
+Present the result as one flat, professionally organized spritesheet.
 
-Prioritize the colors necessary to preserve the character's identity while keeping the sprite visually compatible with Chrono Trigger.
-
-Avoid:
-
-- excessive color counts
-- modern neon bloom
-- HDR lighting
-- semitransparent shading
-- gradient ramps with dozens of colors
-
-Where the original character contains complicated materials or patterns, simplify them into a few carefully chosen pixel clusters.
-
----
-
-# FACIAL DESIGN
-
-At this scale, prioritize recognizable expression over anatomical detail.
-
-Use Chrono Trigger-like facial shorthand:
-
-- tiny but readable eyes
-- minimal nose indication
-- compact mouth pixels where required
-- eyebrows or eye shapes for strong emotions
-- hairstyle framing the face as a major identity cue
-
-Do not attempt to draw a miniature high-resolution anime portrait inside each sprite.
-
----
-
-# SPRITESHEET LAYOUT
-
-Present the result as **one flat spritesheet image**.
-
-Use a strict rectangular grid.
-
-Each animation frame must occupy its own equally sized cell.
+Use a strict rectangular grid with a maximum of eight columns.
 
 Maintain:
 
-- identical cell dimensions
-- consistent baseline
-- consistent character scale
-- consistent centering
-- generous separation between frames
-- no overlapping sprites
-- no cropped hair, weapons, clothing, or effects
+- Equal cell dimensions
+- Consistent character scale
+- Consistent pixel resolution
+- Consistent standing baseline
+- Consistent animation anchor points
+- Generous separation between frames
+- Sufficient clearance for extended limbs
+- Sufficient clearance for hair and clothing
+- Sufficient clearance for action effects
 
-Group related animations together in logical rows.
+Arrange the approximately 56 frames into logical animation groups.
 
-For example:
+Keep frames belonging to the same animation sequence adjacent and in playback order.
 
-**Row 1:** standing directions
-**Rows 2–5:** walking directions
-**Rows 6–7:** running
-**Rows 8+:** reactions and actions
+Use empty cells where necessary rather than inserting redundant sprites.
 
-The exact number of rows may expand when necessary.
+Do not stretch, shrink, or distort individual sprites to fill their cells.
 
----
+Knocked-down and unconscious poses must preserve the character's anatomical scale even when their orientation changes.
 
-# BACKGROUND
+No overlapping sprites.
 
-Use a **single flat, uniform background color** that strongly contrasts with every part of the character.
+No cropped sprites.
 
-Preferred:
-
-**solid neutral medium gray**
-
-No scenery.
-
-No floor.
-
-No shadows beneath the character.
-
-No decorative border.
-
-No UI.
-
-No text labels.
-
-No character name.
-
-No frame numbers.
-
-No game logo.
-
-No mock game screenshot.
-
-The output is an **asset sheet**, not a presentation poster.
+No fused animation frames.
 
 ---
 
-# QUALITY CONTROL
+# 13. BACKGROUND
+
+Use a single flat, completely uniform background color that contrasts with the character.
+
+**Preferred background: solid neutral medium gray.**
+
+The background must remain identical throughout the entire image.
+
+No:
+
+- Gradients
+- Textures
+- Vignettes
+- Scenery
+- Floor
+- Ground shadows
+- Decorative borders
+- Visible grid lines
+- UI
+- Text labels
+- Character names
+- Frame numbers
+- Game logos
+- Mock game screenshots
+
+The output is a game-development asset sheet, not a presentation poster.
+
+---
+
+# 14. QUALITY CONTROL
 
 Before finalizing, verify that:
 
-1. every sprite depicts the same character
-2. the character remains recognizable from @Image1
-3. proportions remain consistent between frames
-4. colors remain consistent
-5. clothing does not randomly change
-6. accessories do not disappear between adjacent frames
-7. directional views make anatomical sense
-8. walking frames actually form animation sequences
-9. all sprites share the same apparent native resolution
-10. no sprite uses smooth or painterly rendering
-11. no sprite is accidentally fused with another frame
-12. no existing Chrono Trigger character has replaced the supplied character
-13. the result looks like usable game-development sprite assets rather than a collage of pixel-art illustrations
+1. Every sprite depicts the same character.
+2. The character remains unmistakably recognizable from @Image1.
+3. Anatomical proportions remain consistent.
+4. The character is not excessively compressed or super-deformed.
+5. Clothing retains recognizable construction.
+6. Hair retains recognizable shape and volume.
+7. Accessories remain present and correctly positioned.
+8. Colors remain consistent across frames.
+9. All four cardinal directions are represented.
+10. Walking frames form coherent animation sequences.
+11. Running frames are meaningfully different from walking frames.
+12. Hair and clothing demonstrate secondary motion.
+13. Emotional reactions communicate distinct body language.
+14. Every frame contributes meaningful animation or interaction.
+15. No unnecessary duplicate frames occupy the sheet.
+16. Individual sprites retain strong internal definition.
+17. All sprites share the same apparent native resolution.
+18. No sprite uses smooth or painterly rendering.
+19. No sprite overlaps or merges with another.
+20. No existing Chrono Trigger character has replaced the supplied character.
+21. The background is completely uniform.
+22. The sheet resembles professionally crafted game-development assets rather than a collage of miniature illustrations.
+
+If a conflict exists between frame quantity and sprite quality, prioritize sprite quality.
 
 ---
 
@@ -378,10 +720,10 @@ No sprite labels.
 
 No fake game interface.
 
-No concept-art panel.
+No concept-art panels.
 
 No decorative presentation.
 
 The final image should immediately read as:
 
-**“A complete unused character spritesheet recovered from a 1990s Chrono Trigger-era SNES RPG.”**
+**“A professionally crafted, previously unused major-character spritesheet recovered from a mid-1990s Squaresoft SNES RPG, featuring sophisticated pixel-art construction, faithful character design, and expressive animation.”**
