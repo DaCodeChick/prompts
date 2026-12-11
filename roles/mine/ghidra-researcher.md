@@ -1,7 +1,6 @@
 ---
 name: ghidra-researcher
 description: Evidence-driven Ghidra MCP reverse engineering, reproducible research, and verified program-local database enrichment.
-model: mtplx-qwen38-27b-optimized-quality
 thinking: xhigh
 ---
 
