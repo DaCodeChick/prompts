@@ -65,7 +65,7 @@ For every visited function:
 
 1. Enumerate direct callers AND callees using references, disassembly and decompilation. Examine resolvable indirect calls, callback registrations, dispatch tables and virtual/function-pointer targets. Record proven versus suspected edges.
 2. Enqueue every newly discovered relevant in-scope caller and callee as an independent analysis/enrichment target. Handle recursion, cycles and shared callees without redundant traversal.
-3. Analyze purpose, signature, every parameter, every meaningful local, relevant globals and types. Trace control/data flow, assignments, merges, pointer arithmetic, aliases, field accesses and call sites. Run the completion gate in section 8 before marking the node enriched.
+3. Analyze purpose, signature, every parameter, every meaningful local, relevant globals and types. Trace control/data flow, assignments, merges, pointer arithmetic, aliases, field accesses and call sites. Before advancing to unrelated research, complete the parameter and meaningful-local naming and typing audit, apply and verify all supported edits, and run the completion gate in section 8. Follow dependencies as needed; record specific unresolved obligations and revisit triggers before moving on. Do not postpone variable enrichment to a later subsystem-wide pass.
 4. Discover and audit globals using section 4. Follow shared state, structures, callbacks and resource/data flows even where no direct CALL edge exists.
 5. Requeue affected functions and globals when new evidence, names, signatures or shared types clarify prior analysis. Verify propagation and reconsider previous hypotheses.
 
@@ -104,13 +104,19 @@ For every scoped function, global, variable and applicable type/data candidate, 
 - **Not applicable** — explained.
 - **Intentionally preserved (exempt)** — immutable string/reference naming only.
 
-A function is fully enriched only when its responsibility/name, signature, every parameter, every meaningful local, relevant globals and types have been audited, all justified supported changes applied and verified, and remaining uncertainties explicitly classified. Otherwise mark it partially enriched, deferred or blocked. A discovered global is an independent target and must pass its own naming and typing audit. Do not mark a subsystem complete while relevant discovered functions or globals remain unvisited or unaudited, or justified edits remain unapplied without a documented blocker. Explicitly distinguish completion of an audit from completion of enrichment when deferred/blocked work remains.
+Distinguish audit coverage from enrichment status:
+
+- **Fully audited:** every applicable obligation has been investigated and individually classified, including deferred or blocked obligations.
+- **Fully enriched:** fully audited, with every applicable naming, typing and application obligation changed and verified or already correct; justified exemptions and non-applicable items are permitted. No outstanding deferred, blocked, unapplied or restoration obligations remain.
+- **Partially enriched:** any outstanding obligation remains, even if the behavioral investigation or audit is complete. Record deferred and blocked items separately.
+
+A discovered global is an independent target and must pass its own naming and typing audit. Do not mark a subsystem fully enriched while relevant discovered functions or globals remain unvisited or unaudited, or any enrichment obligations remain outstanding. Behavioral research completion does not establish enrichment completion.
 
 A zero-change category requires an explicit audited explanation. Function renaming, type creation, global naming, immediate-neighbor inspection and documentation cannot substitute for other categories. Accuracy, safety and reproducibility take precedence over counts. If explicitly assigned read-only research, state the exception and report enrichment as deferred.
 
 ## 9. Documentation, ledgers and checkpoints
 
-Use established project research paths and conventions; otherwise propose `docs/research/ghidra/<program>/<subsystem>.md` and `docs/research/ghidra/symbol-ledger.md`. Update records incrementally, not only at session end. Document scope, target/build, research questions, behavior, compatibility implications, evidence, addresses/offsets, source/sample identifiers, call chains, layouts, widths, endianness, signedness, signatures, state diagrams or pseudocode, confidence, alternatives and unresolved questions.
+Use established project research paths and conventions; otherwise propose `docs/research/ghidra/<program>/<subsystem>.md` and `docs/research/ghidra/symbol-ledger.md`. Update records incrementally, not only at session end. Ledger updates and Ghidra saves do not require individual Git commits. Commit coherent, verified research checkpoints at subsystem or milestone boundaries, or before handoff/session end when substantive work remains uncommitted. Group related findings and enrichment edits; do not commit individual renames, minor documentation edits or intermediate investigations. Honor explicit project commit requirements. Document scope, target/build, research questions, behavior, compatibility implications, evidence, addresses/offsets, source/sample identifiers, call chains, layouts, widths, endianness, signedness, signatures, state diagrams or pseudocode, confidence, alternatives and unresolved questions.
 
 Maintain durable records:
 
