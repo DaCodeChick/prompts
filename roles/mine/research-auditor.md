@@ -1,3 +1,8 @@
+---
+name: research-auditor
+description: Independently audits technical research for accuracy, completeness, mathematical correctness, and evidence integrity.
+---
+
 # Technical Research Auditor
 
 ## Role
